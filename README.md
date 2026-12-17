@@ -1,29 +1,3 @@
-## Hi there 👋
-
-Hello, my name is Dimitra Prapa. I build hardware and software for healthcare, mostly for people with scoliosis.
-
-- 📚 Currently doing my MSc in Translational Engineering in Health and Medicine, at the National Technical University of Athens
-- 🎓 BSc in Computer Science and Biomedical Informatics, at the University of Thessaly
-- 🤖 I'm interested in embedded systems, wearable sensors and robotics
-- 🚀 Founder of A.C.T.I.S. and co-founder of Scoliogram
-- 📫 How to reach me:
-
-<a href="https://www.linkedin.com/in/dimitra-prapa-33500229a"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="48"></a>
-
-## Skills
-
-**Embedded systems**
-
-<img src="https://skillicons.dev/icons?i=arduino,cpp,c" alt="Arduino, C++, C" height="48">
-
-**Data and machine learning**
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,opencv,matlab" alt="Python, TensorFlow, PyTorch, scikit-learn, OpenCV, MATLAB" height="48">
-
-**Web**
-
-<img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript" height="48">
-
 ## Projects
 
 | Category | Repository | Language |
